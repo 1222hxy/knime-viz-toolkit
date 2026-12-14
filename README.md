@@ -21,10 +21,10 @@
 
 ## One-Sentence Install for AI Agents
 
-Copy and send this single prompt to **WorkBuddy, Cursor, Trae, Claude Code, Qwen, Cherry Studio, or Antigravity** — your AI Agent will install the toolkit, wire up MCP/CLI, and render your `.knwf` charts automatically:
+This example uses the CLI. The optional MCP server requires [separate configuration](#ai-agent--mcp-integration).
 
 ```text
-Please install knime-viz-toolkit from https://github.com/1222hxy/knime-viz-toolkit.git (pip install "git+https://github.com/1222hxy/knime-viz-toolkit.git[mcp]"), then inspect my executed KNIME workflow (.knwf) using `knime-viz` and render all charts in `dark_transparent` (or `editorial`) 300-DPI theme.
+Please install knime-viz-toolkit from https://github.com/1222hxy/knime-viz-toolkit.git (pip install "knime-viz-toolkit[mcp] @ git+https://github.com/1222hxy/knime-viz-toolkit.git"), then inspect my executed KNIME workflow (.knwf) using `knime-viz` and render all charts in `dark_transparent` (or `editorial`) 300-DPI theme.
 ```
 
 > **One-liner for terminal users:**

@@ -21,10 +21,10 @@
 
 ## 发给 AI Agent 的一句话安装（零基础直接复制）
 
-把下面这句话直接发给 **腾讯 WorkBuddy、Cursor、Trae、通义千问、Cherry Studio、Claude Code 或 Antigravity**，AI 会自动帮你装好工具包并读取 `.knwf` 生成高清图表：
+下面的示例使用命令行。如需连接 MCP 服务器，请另行参考下方的 MCP 配置说明。
 
 ```text
-请帮我从 https://github.com/1222hxy/knime-viz-toolkit.git 安装 knime-viz-toolkit（执行 pip install "git+https://github.com/1222hxy/knime-viz-toolkit.git[mcp]"），然后用 `knime-viz` 读取我当前文件夹里的已执行 KNIME 工作流（.knwf），把所有节点图和模型对比图按 `dark_transparent`（透明底深色 PPT）和 `editorial`（出版风）300 DPI 高清导出。
+请帮我从 https://github.com/1222hxy/knime-viz-toolkit.git 安装 knime-viz-toolkit（执行 pip install "knime-viz-toolkit[mcp] @ git+https://github.com/1222hxy/knime-viz-toolkit.git"），然后用 `knime-viz` 读取我当前文件夹里的已执行 KNIME 工作流（.knwf），把所有节点图和模型对比图按 `dark_transparent`（透明底深色 PPT）和 `editorial`（出版风）300 DPI 高清导出。
 ```
 
 > **终端一行极速安装：**
